@@ -26,6 +26,7 @@ AI Engineering Manager | Agentic AI Architect | FDE | M.Tech (AI & ML) @ IIT
 🔭 Building Enterprise Agentic AI Platforms
 
 🔭 Contributing to:
+- Google Agent Development Kit
 - LangGraph
 - Kubeflow
 - Kubernetes
@@ -47,7 +48,7 @@ Python | Java | SQL | Go | Bash
 
 ### Agentic AI
 
-LangGraph | CrewAI | AutoGen | MCP | LangChain | LlamaIndex
+ADK | LangGraph | CrewAI | AutoGen | MCP | LangChain | LlamaIndex
 
 ### Machine Learning
 
@@ -63,7 +64,7 @@ Docker | Kubernetes | Kubeflow
 
 ### Databases
 
-Neo4j | PostgreSQL | Pinecone | Weaviate | Qdrant
+Neo4j | Qdrant | PostgreSQL | Pinecone | Weaviate 
 
 ---
 
@@ -71,7 +72,7 @@ Neo4j | PostgreSQL | Pinecone | Weaviate | Qdrant
 
 ### Agentic RAG Platform
 
-Enterprise-grade RAG platform using LangGraph, Neo4j and Vector Databases.
+Enterprise-grade RAG platform using ADK, LangGraph, Neo4j and Vector Databases.
 
 ### MCP Client & Server Framework
 
@@ -97,14 +98,7 @@ Research focusing on Event Cameras and Robust Computer Vision.
 
 ---
 
-## Certifications
-
-
-
 ## Connect With Me
-
-LinkedIn:
-www.linkedin.com/in/balaji-k7
 
 Portfolio:
 
